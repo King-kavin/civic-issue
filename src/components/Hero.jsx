@@ -6,7 +6,10 @@ function Hero() {
 
         <p>
           Empower citizens to report civic issues instantly with
-          real-time tracking and smart department routing.
+          real-time tracking
+          kugvfeyfvyf
+          fsvfta
+          fhf and smart department routing.
         </p>
 
         <button>Get Started</button>
